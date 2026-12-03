@@ -1,5 +1,7 @@
 ## Stack de Ingeniería y Arquitectura de Software
 
+**Ingeniero en Desarrollo y Gestión de Software** — Universidad Tecnológica de León (UTL) · Registro DGP.
+
 Perfil técnico enfocado en el desarrollo de software de extremo a extremo (*end-to-end*): desde interfaces de usuario reactivas y APIs de alto rendimiento hasta empaquetado multiplataforma, infraestructura en servidores e integración con hardware.
 
 ---
@@ -14,9 +16,9 @@ Perfil técnico enfocado en el desarrollo de software de extremo a extremo (*end
 ![Electron](https://img.shields.io/badge/Electron-0D1117?style=flat-square&logo=electron&logoColor=47848F)
 ![Electrobun](https://img.shields.io/badge/Electrobun-0D1117?style=flat-square&logo=bun&logoColor=38BDF8)
 
-* **Stack Moderno End-to-End:** Diseño y construcción de aplicaciones full-stack cohesionadas combinando **Vue 3** en el cliente con **ElysiaJS** sobre **Bun** para servicios backend de baja latencia.
-* **Flujos con Tipado Estricto (Type-Safe):** Uso de **TypeScript** en capas frontend y backend para mantener contratos de datos estrictos, esquemas de API predecibles y código mantenible.
-* **Convergencia Web y Escritorio:** Desarrollo de aplicaciones de escritorio multiplataforma con **Electron** y **Electrobun**, aprovechando tecnologías web y runtimes nativos ligeros.
+- **Stack Moderno End-to-End:** Diseño y construcción de aplicaciones full-stack cohesionadas combinando **Vue 3** en el cliente con **ElysiaJS** sobre **Bun** para servicios backend de baja latencia.
+- **Flujos con Tipado Estricto (Type-Safe):** Uso de **TypeScript** en capas frontend y backend para mantener contratos de datos estrictos, esquemas de API predecibles y código mantenible.
+- **Convergencia Web y Escritorio:** Desarrollo de aplicaciones de escritorio multiplataforma con **Electron** y **Electrobun**, aprovechando tecnologías web y runtimes nativos ligeros.
 
 ---
 
@@ -31,9 +33,9 @@ Perfil técnico enfocado en el desarrollo de software de extremo a extremo (*end
 ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6)
 
-* **Arquitecturas de Componentes y SPAs:** Construcción de interfaces modulares y reactivas con **Vue 3**, **React** y **Angular**, adaptando la elección del framework a la escala y rendimiento requeridos.
-* **Optimización Web y Contenido:** Desarrollo de plataformas web rápidas con **Astro**, **HTML5** semántico y **CSS3** moderno.
-* **Progressive Web Apps (PWA):** Implementación de capacidades offline, *service workers* y experiencias web instalables multi-dispositivo.
+- **Arquitecturas de Componentes y SPAs:** Construcción de interfaces modulares y reactivas con **Vue 3**, **React** y **Angular**, adaptando la elección del framework a la escala y rendimiento requeridos.
+- **Optimización Web y Contenido:** Desarrollo de plataformas web rápidas con **Astro**, **HTML5** semántico y **CSS3** moderno.
+- **Progressive Web Apps (PWA):** Implementación de capacidades offline, *service workers* y experiencias web instalables multi-dispositivo.
 
 ---
 
@@ -50,9 +52,9 @@ Perfil técnico enfocado en el desarrollo de software de extremo a extremo (*end
 ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![NoSQL](https://img.shields.io/badge/NoSQL-0D1117?style=flat-square&logo=mongodb&logoColor=47A248)
 
-* **Ingeniería de APIs Multi-Runtime:** Desarrollo y consumo de APIs REST en producción con **Node.js / Bun** (`ElysiaJS`, `Fastify`, `Express`), **Java**, **Python** y **C# (.NET)**.
-* **Persistencia de Datos:** Diseño de esquemas relacionales y modelos documentales en motores **SQL** y **NoSQL**, optimizando consultas e integración de servicios.
-* **Interoperabilidad de Sistemas:** Conexión entre servicios heterogéneos, APIs de terceros y sistemas internos con serialización limpia de datos.
+- **Ingeniería de APIs Multi-Runtime:** Desarrollo y consumo de APIs REST en producción con **Node.js / Bun** (`ElysiaJS`, `Fastify`, `Express`), **Java**, **Python** y **C# (.NET)**.
+- **Persistencia de Datos:** Diseño de esquemas relacionales y modelos documentales en motores **SQL** y **NoSQL**, optimizando consultas e integración de servicios.
+- **Interoperabilidad de Sistemas:** Conexión entre servicios heterogéneos, APIs de terceros y sistemas internos con serialización limpia de datos.
 
 ---
 
@@ -66,9 +68,9 @@ Perfil técnico enfocado en el desarrollo de software de extremo a extremo (*end
 ![Capacitor](https://img.shields.io/badge/Capacitor-0D1117?style=flat-square&logo=capacitor&logoColor=119EFF)
 ![Python Flet](https://img.shields.io/badge/Flet-0D1117?style=flat-square&logo=python&logoColor=3776AB)
 
-* **Aplicaciones de Escritorio Multiplataforma:** Construcción de software nativo para escritorio con **Electron**, **Electrobun** y **Flet**, integrando acceso al sistema de archivos y procesos locales.
-* **Aplicaciones Móviles:** Desarrollo nativo e híbrido para Android mediante **Kotlin**, **React Native** y **Capacitor**.
-* **Conectividad Inalámbrica con Hardware:** Implementación de apps con protocolos de comunicación directa por **Bluetooth (BT)** y **WiFi** para interactuar con dispositivos y sensores externos.
+- **Aplicaciones de Escritorio Multiplataforma:** Construcción de software nativo para escritorio con **Electron**, **Electrobun** y **Flet**, integrando acceso al sistema de archivos y procesos locales.
+- **Aplicaciones Móviles:** Desarrollo nativo e híbrido para Android mediante **Kotlin**, **React Native** y **Capacitor**.
+- **Conectividad Inalámbrica con Hardware:** Implementación de apps con protocolos de comunicación directa por **Bluetooth (BT)** y **WiFi** para interactuar con dispositivos y sensores externos.
 
 ---
 
@@ -79,8 +81,8 @@ Perfil técnico enfocado en el desarrollo de software de extremo a extremo (*end
 ![Windows IIS](https://img.shields.io/badge/Windows_IIS-0D1117?style=flat-square&logo=windows&logoColor=0078D6)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
 
-* **Despliegue y Hosting en Servidores:** Configuración, despliegue y mantenimiento de servicios web y APIs en entornos **VPS (Linux/Windows)** e **Internet Information Services (IIS)**.
-* **Compilación y Empaquetado de Producción:** Generación de artefactos listos para distribución —incluyendo binarios **`.exe`**, **`.jar`**, **`.bin`** y **`.apk`**— en ecosistemas **Node.js/Bun**, **Java** y **Python**.
+- **Despliegue y Hosting en Servidores:** Configuración, despliegue y mantenimiento de servicios web y APIs en entornos **VPS (Linux/Windows)** e **Internet Information Services (IIS)**.
+- **Compilación y Empaquetado de Producción:** Generación de artefactos listos para distribución —incluyendo binarios **`.exe`**, **`.jar`**, **`.bin`** y **`.apk`**— en ecosistemas **Node.js/Bun**, **Java** y **Python**.
 
 ---
 
@@ -90,17 +92,18 @@ Perfil técnico enfocado en el desarrollo de software de extremo a extremo (*end
 ![Arduino](https://img.shields.io/badge/Arduino-0D1117?style=flat-square&logo=arduino&logoColor=00979D)
 ![C++](https://img.shields.io/badge/C%2B%2B-0D1117?style=flat-square&logo=cplusplus&logoColor=00599C)
 
-* **Electrónica y Domótica:** Diseño electrónico, programación de microcontroladores (**Arduino** / **C++**) y soluciones de domótica intermedia integradas con paneles web o móviles.
-* **Diseño CAD y Fabricación Digital:** Modelado técnico 2D y 3D para prototipado físico mediante **impresión 3D** y **corte láser**.
+- **Electrónica y Domótica:** Diseño electrónico, programación de microcontroladores (**Arduino** / **C++**) y soluciones de domótica intermedia integradas con paneles web o móviles.
+- **Diseño CAD y Fabricación Digital:** Modelado técnico 2D y 3D para prototipado físico mediante **impresión 3D** y **corte láser**.
 
 ---
 
 ### <img src="https://cdn.simpleicons.org/readthedocs/C9D1D9" width="20" height="20" align="absmiddle" /> Technical Summary
 
-> **Abstract:** Full-stack and cross-platform software engineering profile focused on end-to-end system architecture—spanning reactive web interfaces, low-latency REST APIs, native desktop/mobile packaging, server administration, and hardware-software integration.
+> **Abstract:** Full-stack and cross-platform software engineering profile by a B.Eng. in Software Development and Management (registered with DGP), focused on end-to-end system architecture—spanning reactive web interfaces, low-latency REST APIs, native desktop/mobile packaging, server administration, and hardware-software integration.
 
 | Layer | Core Stack | Engineering Scope |
 | :--- | :--- | :--- |
+| **Education & Credential** | `B.Eng. Software Development & Management` · `DGP Registered` | Official electronic degree registered with the Directorate General of Professions |
 | **Current R&D Focus** | `Bun` · `TypeScript` · `Vue 3` · `ElysiaJS` · `Electrobun` | Type-safe full-stack applications and lightweight desktop runtimes |
 | **Frontend & Web** | `Vue 3` · `React` · `Angular` · `Astro` · `HTML5` · `CSS3` | Modular SPAs, static optimization, and offline-capable PWAs |
 | **Backend & Data** | `Node.js` · `Fastify` · `Express` · `Java` · `Python` · `.NET (C#)` · `SQL` · `NoSQL` | Multi-runtime REST API design, schema modeling, and system interoperability |
